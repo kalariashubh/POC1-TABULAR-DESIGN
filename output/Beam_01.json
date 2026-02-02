@@ -1,0 +1,724 @@
+[
+  {
+    "beam_no": "B252a",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "2-T20+1-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@150C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "REBARING IN D-WALL"
+  },
+  {
+    "beam_no": "B252b",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "2-T20+1-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@150C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B252c",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "2-T20+1-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@100C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B252d",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "2-T12"
+    },
+    "bottom_rf": {
+      "through": "2-T20+1-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@150C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B252e",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "2-T12",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "2-T20+1-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B252f",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "2-T20+1-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B252g",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "2-T20+1-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B252h",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "2-T12"
+    },
+    "bottom_rf": {
+      "through": "2-T20+1-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B252i",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "2-T12",
+      "extra_right": "3-T16"
+    },
+    "bottom_rf": {
+      "through": "2-T20+1-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@100C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B252j",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "3-T16",
+      "extra_right": "3-T16"
+    },
+    "bottom_rf": {
+      "through": "2-T20+1-T16",
+      "extra_mid": "2-T20+1-T16 (ALL)"
+    },
+    "stirrups": {
+      "left": "T10@100C/C(ALL)",
+      "mid": "T10@125C/C(ALL)",
+      "right": "T10@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B253a",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "3-T16"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@100C/C(ALL)",
+      "mid": "T8@100C/C(ALL)",
+      "right": "T8@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B253b",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "3-T16",
+      "extra_right": "3-T16"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "2-T16(ALL)"
+    },
+    "stirrups": {
+      "left": "T10-3L@100C/C(ALL)",
+      "mid": "T10-3L@100C/C(ALL)",
+      "right": "T10-3L@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B253c",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16(ALL)",
+      "extra_left": "3-T16(ALL)",
+      "extra_right": "3-T16"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "2-T16(ALL)"
+    },
+    "stirrups": {
+      "left": "T10-3L@100C/C(ALL)",
+      "mid": "T10-3L@100C/C(ALL)",
+      "right": "T10-3L@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B253d",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16(ALL)",
+      "extra_left": "3-T16(ALL)",
+      "extra_right": "3-T16"
+    },
+    "bottom_rf": {
+      "through": "-",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T10-3L@100C/C(ALL)",
+      "mid": "T10-3L@100C/C(ALL)",
+      "right": "T10-3L@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B254",
+    "size": "230X600",
+    "top_rf": {
+      "through": "2-T16+1-T12",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "2-T16+1-T12",
+      "extra_mid": "2-T12"
+    },
+    "stirrups": {
+      "left": "T10@100C/C(ALL)",
+      "mid": "T10@150C/C(ALL)",
+      "right": "T10@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255a",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "2-T12"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T10@150C/C(ALL)",
+      "right": "T10@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255b",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@150C/C(ALL)",
+      "mid": "T8@150C/C(ALL)",
+      "right": "T8@150C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255c",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "2-T12"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "2-T12"
+    },
+    "stirrups": {
+      "left": "T8@100C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255d",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "2-T12",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@150C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255e",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255f",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255g",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@150C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255h",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255i",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@150C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255j",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "2-T12"
+    },
+    "stirrups": {
+      "left": "T8@100C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255k",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@150C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255l",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B255m",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@150C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "REBARING IN D-WALL"
+  },
+  {
+    "beam_no": "B256",
+    "size": "230X600",
+    "top_rf": {
+      "through": "2-T16+1-T12",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "2-T16+1-T12",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@100C/C(ALL)",
+      "mid": "T8@100C/C(ALL)",
+      "right": "T8@100C/C(ALL)"
+    },
+    "remarks": "REBARING IN D-WALL"
+  },
+  {
+    "beam_no": "B257",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "3-T16(ALL)"
+    },
+    "stirrups": {
+      "left": "T8@100C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@100C/C(ALL)"
+    },
+    "remarks": "REBARING IN D-WALL"
+  },
+  {
+    "beam_no": "B258a",
+    "size": "230X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "3-T16"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "3-T16(ALL)"
+    },
+    "stirrups": {
+      "left": "T8@100C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B258b",
+    "size": "230X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "3-T16",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "3-T16(ALL)"
+    },
+    "stirrups": {
+      "left": "T8@100C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B259a",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "3-T16(ALL)"
+    },
+    "stirrups": {
+      "left": "T8@100C/C(ALL)",
+      "mid": "T8@100C/C(ALL)",
+      "right": "T8@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B259b",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "3-T16(ALL)"
+    },
+    "stirrups": {
+      "left": "T8@100C/C(ALL)",
+      "mid": "T8@100C/C(ALL)",
+      "right": "T8@100C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B260a",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@150C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B260b",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B260c",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@125C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  },
+  {
+    "beam_no": "B260d",
+    "size": "300X600",
+    "top_rf": {
+      "through": "3-T16",
+      "extra_left": "-",
+      "extra_right": "-"
+    },
+    "bottom_rf": {
+      "through": "3-T16",
+      "extra_mid": "-"
+    },
+    "stirrups": {
+      "left": "T8@125C/C(ALL)",
+      "mid": "T8@150C/C(ALL)",
+      "right": "T8@125C/C(ALL)"
+    },
+    "remarks": "-"
+  }
+]
