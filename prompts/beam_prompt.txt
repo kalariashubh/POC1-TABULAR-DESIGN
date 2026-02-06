@@ -11,12 +11,18 @@ Rules:
 - Follow the schema exactly
 - DO not miss any beam from the image extracted
 - It should be like C/C(ALL) and not C/(C/ALL) in stirrups if it is there.
+- In size, format like 200X600, 400X750, etc may be given so for that first value should be written in breadth and second value in depth.
+- Schema should depend on the pdf as it may change so change the schema accordingly according to names written in the top of the pdf given.
+- Given schema below is for example 
 
 JSON schema:
 
 {
   "beam_no": "",
-  "size": "",
+  "size": {
+    "breadth": "",
+    "depth": ""
+  },
   "top_rf": {
     "through": "",
     "extra_left": "",
